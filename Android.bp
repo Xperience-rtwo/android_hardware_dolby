@@ -14,7 +14,7 @@
 
 soong_namespace {
     imports: [
-        "vendor/motorola/sm8550-common",
+        "vendor/motorola/rtwo",
     ],
 }
 
